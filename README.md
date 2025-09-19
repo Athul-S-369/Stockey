@@ -1,4 +1,5 @@
 # Stockey - Human-AI Hybrid Trading System
+**Note:** This project is currently **under development**. Features, models, and datasets are being built and refined. Expect updates and improvements over time.
 
 A comprehensive algorithmic trading system that combines AI-driven decision making with human oversight and safety controls.
 
